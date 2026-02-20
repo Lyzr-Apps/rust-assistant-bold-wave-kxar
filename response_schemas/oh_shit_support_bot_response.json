@@ -1,0 +1,20 @@
+{
+  "agent_name": "Oh Shit Support Bot",
+  "agent_id": "69986a7c0c34a42cc6b185b9",
+  "description": "Answers player questions about server rules, VIP/VIP+ perks, report procedures, and general server info using an edgy/playful Rust-culture tone. Escalates complex issues by directing players to an admin contact form.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "message": "string",
+    "should_escalate": "boolean",
+    "escalation_reason": "string",
+    "suggested_category": "string"
+  },
+  "example_response": {
+    "message": "The bot's response message to the player",
+    "should_escalate": false,
+    "escalation_reason": "Reason for escalation, empty string if not escalating",
+    "suggested_category": "Suggested issue category for admin form if escalating: Bug, Report, VIP Issue, or Other. Empty string if not escalating."
+  }
+}

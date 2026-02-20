@@ -1,0 +1,11 @@
+{
+  "agents": [
+    {
+      "name": "Oh Shit Support Bot",
+      "agent_id": "69986a7c0c34a42cc6b185b9",
+      "type": "single",
+      "has_knowledge_base": true,
+      "rag_id": "69986a67e12ce168202eb856"
+    }
+  ]
+}

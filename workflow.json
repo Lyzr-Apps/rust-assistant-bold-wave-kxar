@@ -1,0 +1,32 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Player Message",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "support_bot_agent",
+      "type": "Agent",
+      "label": "Oh Shit Support Bot",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Bot Response",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "support_bot_agent"
+    },
+    {
+      "source": "support_bot_agent",
+      "target": "output_node"
+    }
+  ]
+}

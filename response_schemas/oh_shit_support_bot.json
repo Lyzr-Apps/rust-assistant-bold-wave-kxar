@@ -1,0 +1,15 @@
+{
+  "agent_name": "Oh Shit Support Bot",
+  "agent_id": "69986a7c0c34a42cc6b185b9",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "has_knowledge_base": true,
+  "rag_id": "69986a67e12ce168202eb856",
+  "schema": {
+    "message": "string - The bot's response message to the player",
+    "should_escalate": "boolean - Whether this issue should be escalated to an admin",
+    "escalation_reason": "string - Reason for escalation, empty if not escalating",
+    "suggested_category": "string - Suggested issue category for admin form if escalating"
+  }
+}
